@@ -1,0 +1,10 @@
+=======================================
+          ATM TRANSACTION RECEIPT      
+=======================================
+Date/Time   : 2026-12-20 11:49:23
+Account No  : 1001001
+Transaction : WITHDRAW
+Amount      : ₹1,000.00
+Balance     : ₹44,000.00
+=======================================
+     Thank you for using our ATM!      
